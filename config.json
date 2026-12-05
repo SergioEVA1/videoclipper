@@ -11,4 +11,5 @@
   "quantidade_videos": 2,
   "duracao_parte_seg": 540.0,
   "voz": "pt-BR-AntonioNeural"
+  "prompt_analise": "Analise o vídeo e liste os trechos relevantes. Responda APENAS com um array JSON, em que cada item tem os campos inicio, fim, acao, tags e elementos_visiveis (lista de nomes). Tempos em segundos."
 }

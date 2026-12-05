@@ -1,0 +1,14 @@
+{
+  "nomes_personagens": [],
+  "sinonimos": {},
+  "ignorar_nomes": [],
+  "marcadores_tela": {},
+  "frases_finais": [
+    "Se inscreva para ver os próximos vídeos!",
+    "Comente qual parte você quer ver no próximo!"
+  ],
+  "mapas_por_arquivo": {},
+  "quantidade_videos": 2,
+  "duracao_parte_seg": 540.0,
+  "voz": "pt-BR-AntonioNeural"
+}

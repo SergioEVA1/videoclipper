@@ -1,0 +1,9 @@
+venv/
+entrada/
+analises/
+saida/
+historico_temas.json
+clipes_usados.json
+*.ttf
+__pycache__/
+*.bak
